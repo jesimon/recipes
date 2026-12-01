@@ -35,7 +35,7 @@ def page(r):
     if r.get("yield"):
         ld["recipeYield"] = r["yield"]
     if r.get("image"):
-        ld["image"] = f"https://inspiredbygoodfood.org/images/{r['image']}"
+        ld["image"] = f"https://our-recipes-09w8.onrender.com/images/{r['image']}"
     if r.get("source", {}).get("url"):
         ld["isBasedOn"] = r["source"]["url"]
 
