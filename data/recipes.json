@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "guacamole",
+    "name": "Guacamole",
+    "categories": ["Side Dishes", "Vegetarian"],
+    "summary": "Chunky fresh guacamole: chopped, never mashed.",
+    "image": "guacamole.jpg",
+    "intro": "Fresh guacamole is one of my favorite dishes. It's easy, it takes just minutes to prepare, and it tastes great! I prefer mine chunky rather than mashed: I chop the avocado finely and stir it gently with everything else.",
+    "yield": "About 2 cups",
+    "ingredients": [
+      "3 medium avocados, chopped finely, but not mashed",
+      "1 medium tomato (or 2 Roma tomatoes), peeled, seeded and chopped",
+      "About 1/3 to 1/2 of a medium onion (I use yellow Vidalia onions, but red or white would be fine)",
+      "1 1/2 teaspoons finely chopped Serrano or jalapeño pepper",
+      "1 tablespoon chopped fresh cilantro",
+      "1 tablespoon fresh-squeezed lemon juice",
+      "1/2 teaspoon salt",
+      "A little chopped tomato, onion and cilantro for garnish (optional)"
+    ],
+    "steps": [
+      "Cut the avocados in half, peel them, remove the seeds, then chop them into small bits. Place in a bowl.",
+      "Dip the tomato into boiling water for about 10 seconds; the skin will then peel off easily. Remove the seeds, dice, and add to the bowl.",
+      "Dice the onion and add it to the bowl.",
+      "Mince the Serrano pepper very finely so nobody bites into a big piece of hot pepper. Add about 1 1/2 teaspoons (more or less, depending on how spicy you want it).",
+      "Add the chopped cilantro, lemon juice and salt.",
+      "Stir everything together gently. Try not to mash it; just mix the ingredients.",
+      "Sprinkle chopped tomato, onion and cilantro on top as garnish (optional) and serve with tortilla chips."
+    ],
+    "notes": "Best served right away. If you need to make it ahead, press plastic wrap directly onto the surface of the guacamole to keep air off it so it doesn't turn brown, and refrigerate until serving."
+  },
+  {
+    "slug": "hummus",
+    "name": "Hummus",
+    "categories": ["Side Dishes", "Vegetarian"],
+    "summary": "My mom's hummus, smooth and creamy from the food processor.",
+    "image": "hummus.jpg",
+    "intro": "Hummus is another delicious vegetarian recipe that's super-easy to make. Credit goes to my mom: she's been making this for me since I was a small child, and she served it at her cafe in Woodstock, IL, Expressly Leslie Vegetarian Specialties. This is a modified version of her recipe.",
+    "yield": "About 4 cups",
+    "ingredients": [
+      "1 large can (29 ounces) Ziyad chick peas (or roughly 3 cups)",
+      "2 cloves garlic",
+      "1/2 cup tahina (I recommend the Ziyad brand here too)",
+      "1/4 cup extra virgin olive oil",
+      "Juice of 2 lemons",
+      "3/4 teaspoon salt",
+      "1 rounded teaspoon cumin",
+      "1/4 cup bean liquid (from the can)",
+      "Paprika and extra olive oil, for serving"
+    ],
+    "steps": [
+      "Drain the chick peas, setting the liquid aside.",
+      "Pulse the garlic cloves in a food processor to mince them, scraping down the sides as needed.",
+      "Add all the other ingredients except the bean liquid.",
+      "Turn on the food processor and slowly add the bean liquid through the feed tube while it runs. Use more or less to get the consistency you like.",
+      "Blend until smooth and creamy, about 3 to 5 minutes.",
+      "Spoon into a bowl, drizzle with extra virgin olive oil and sprinkle with paprika. Serve with fresh, warm pita bread."
+    ]
+  },
+  {
+    "slug": "sweet-potato-chips",
+    "name": "Sweet Potato Chips",
+    "categories": ["Side Dishes", "Vegetarian"],
+    "summary": "Thin, crisp sweet potato chips with sea salt.",
+    "image": "sweet-potato-chips.jpg",
+    "intro": "Sweet potato chips are so much tastier than boring old potato chips, and much better looking! There's no secret to the recipe, just sweet potatoes and sea salt, but there are a few tricks to getting them right.",
+    "ingredients": [
+      "Sweet potatoes",
+      "Canola oil, for frying",
+      "Sea salt",
+      "Chopped chives, chervil or parsley, for garnish (optional)"
+    ],
+    "steps": [
+      "Heat the oil to about 375°F. It has to be very hot. (I use canola oil for its health benefits and its higher smoke point.)",
+      "Slice the sweet potatoes very thinly and evenly. A good mandoline on its thinnest setting (1/32 inch on mine) works best.",
+      "Rinse the slices in cold water, then dry them thoroughly. They must be dry before frying; a salad spinner works well, or use paper towels.",
+      "Fry in small batches of about 20 chips. Too many at once lowers the oil temperature and the chips come out chewy.",
+      "Drain on paper towels and sprinkle with sea salt right away. Garnish with chopped chives, chervil or parsley if you like."
+    ]
+  },
+  {
+    "slug": "tenderloin-filet-and-braised-brussels-sprouts",
+    "name": "Tenderloin Filet and Braised Brussels Sprouts",
+    "categories": ["Meat"],
+    "summary": "Broiled grass-fed filets with a red wine shallot reduction and braised Brussels sprouts.",
+    "image": "filet-and-brussels-sprouts.jpg",
+    "intro": "Here's one for the meat-eaters. If you've never tasted the difference between organic grass-fed beef and what most grocery stores sell, you must! I served these filets with a red wine reduction with shallots and a side of braised Brussels sprouts.",
+    "ingredients": [
+      "Grass-fed beef tenderloin filets",
+      "About 1 cup extra virgin olive oil",
+      "Salt and black pepper",
+      "About 1 tablespoon soy sauce",
+      "Shallots, finely chopped",
+      "About 1 cup organic beef stock",
+      "1 cup good dry red wine",
+      "2 tablespoons butter, plus more for the sprouts",
+      "Brussels sprouts"
+    ],
+    "steps": [
+      "Marinate the filets in the olive oil with a little salt, black pepper and the soy sauce.",
+      "Put a thick cast-iron pan on the top rack and preheat the oven to 500°F, then switch to the broiler.",
+      "Put the steaks in the hot pan, about 6 inches from the broiler. A few minutes per side is all it takes, depending on how you like them. Check with an instant-read thermometer and take them out about 5 degrees below your target, since the temperature keeps rising as they rest.",
+      "Let the filets rest for 8 to 10 minutes before cutting.",
+      "Meanwhile, boil the Brussels sprouts until tender, then braise them with some butter and finely chopped shallots.",
+      "While the filets rest, move the cast-iron pan to the stovetop. Add chopped shallots, the beef stock, the red wine and 2 tablespoons of butter, and boil it down until it starts to thicken. Pour over the filets and serve."
+    ]
+  },
+  {
+    "slug": "buffalo-chicken-bites",
+    "name": "Buffalo Chicken Bites",
+    "categories": ["Poultry"],
+    "summary": "Crispy bite-sized boneless chicken with a buffalo dipping sauce.",
+    "image": "buffalo-chicken-bites.jpg",
+    "intro": "Crispy bite-sized boneless chicken with a buffalo-style dipping sauce. Yum! The key here is to buy good chicken: organic, free-range and antibiotic-free if you can find it.",
+    "ingredients": [
+      "2 to 3 boneless skinless chicken breasts",
+      "Canola oil, for frying",
+      "1 1/2 to 2 cups all-purpose flour, seasoned to taste (I use salt, paprika, cumin and a bit of cayenne)",
+      "3 eggs, beaten",
+      "Panko bread crumbs (regular bread crumbs work too)",
+      "1/2 cup Frank's RedHot sauce",
+      "1/4 cup (half stick) butter, melted"
+    ],
+    "steps": [
+      "Heat the oil to about 375°F.",
+      "While the oil heats, cut the chicken into bite-sized pieces and set up three bowls: seasoned flour, beaten eggs and panko.",
+      "Dip each piece in the flour, then the egg, then coat with panko.",
+      "Gently drop the chicken into the oil and fry until golden brown and cooked through, about 2 minutes if the oil is hot enough and the pieces are small.",
+      "For the sauce, stir together the hot sauce and melted butter. Serve!"
+    ]
+  },
+  {
+    "slug": "honey-wheat-bread",
+    "name": "Honey Wheat Bread",
+    "categories": ["Breads"],
+    "summary": "A crusty honey wheat boule, baked on tile with a burst of steam.",
+    "image": "honey-wheat-bread.jpg",
+    "intro": "Breadmaking is an art one can spend a lifetime perfecting, and I've only just begun! Julia Child taught me that the key to a nice crust is steam during the first 5 to 8 minutes of baking. I heat a brick on the stove and drop it into a pan of water in the bottom of the oven, and bake on a ceramic tile on the upper rack.",
+    "yield": "1 loaf",
+    "ingredients": [
+      "14 ounces bread flour",
+      "6 ounces whole wheat flour",
+      "10 ounces lukewarm water",
+      "4 ounces honey",
+      "2 teaspoons salt",
+      "1 teaspoon active dry yeast",
+      "Extra virgin olive oil, for the top",
+      "Equipment: 1 brick (for steam) and 1 large ceramic floor tile or several quarry tiles (for a baking surface)"
+    ],
+    "steps": [
+      "Weigh the ingredients on a digital kitchen scale, pressing tare after each one so you measure from zero every time.",
+      "Put the dry ingredients in a food processor with a dough blade, or an electric mixer, and mix briefly to blend.",
+      "With the machine running, slowly add the water and honey, combined.",
+      "With a mixer, mix on medium for about 10 minutes. With a food processor, run on the dough setting until a ball forms, then keep going for 45 seconds to 1 minute.",
+      "Put the dough in a lightly oiled bowl and let it rise at room temperature (about 70°F) for around 2 hours, until doubled. You can also let it rise slowly in the refrigerator overnight.",
+      "Punch down and knead the dough, then shape it into a ball (or any shape you like). Let it rise for another hour.",
+      "Put the tile on the upper rack and preheat the oven to 400°F for at least 20 minutes. About 10 minutes before baking, heat the brick on a burner over a high flame. (Practice moving the brick beforehand; I use two sets of metal tongs.)",
+      "Rub olive oil on the dough and slash a # pattern on top with a razor blade or very sharp knife.",
+      "Put a 9 x 4 inch pan with about an inch of water in the bottom of the oven, then carefully set the hot brick in it. Watch out: this makes a lot of steam!",
+      "Set the dough on the tile in the upper third of the oven and bake for 30 minutes at 400°F, taking the water pan out after the first 5 to 8 minutes.",
+      "Lower to 375°F and bake another 10 to 15 minutes, until the crust is golden brown and the inside reaches about 200°F.",
+      "Cool on a wire rack for at least 20 minutes."
+    ]
+  },
+  {
+    "slug": "chili-con-carne",
+    "name": "Chili Con Carne",
+    "categories": ["Meat"],
+    "summary": "A big pot of family-recipe chili with beer and two kinds of peppers.",
+    "image": "chili.jpg",
+    "intro": "Another family recipe that I've updated to suit my own taste through experimenting. It makes a fairly large batch, with plenty for leftovers.",
+    "yield": "12 to 14 servings",
+    "ingredients": [
+      "2 medium yellow onions, chopped",
+      "1 green bell pepper, chopped",
+      "1 red bell pepper, chopped",
+      "1 tablespoon extra virgin olive oil",
+      "2 pounds ground beef (as always, I recommend grass-fed)",
+      "2 large cans (30.5 oz) Brooks Chili Beans (mild or hot, or one of each)",
+      "1/2 cup ketchup",
+      "1 can (6 oz) tomato paste",
+      "2 cans (14 oz) diced tomatoes",
+      "1/2 bottle of good beer",
+      "4 teaspoons cumin",
+      "2 tablespoons chili powder",
+      "2 teaspoons salt",
+      "1/2 teaspoon pepper",
+      "1 teaspoon cayenne pepper (optional; skip or use more to taste)",
+      "1/2 onion and shredded cheddar or Mexican cheese blend, for garnish (optional)"
+    ],
+    "steps": [
+      "Sauté the onions, green and red peppers and ground beef in the olive oil.",
+      "Add the diced tomatoes and ketchup, then simmer for 30 minutes.",
+      "Add the tomato paste, chili beans and beer, then simmer for another 30 minutes.",
+      "Add the seasoning, adjusting to taste.",
+      "Serve topped with finely chopped fresh onion and shredded cheese, if you like."
+    ]
+  },
+  {
+    "slug": "challah",
+    "name": "Challah",
+    "categories": ["Breads"],
+    "summary": "Braided Sabbath bread made in the food processor, and the best base for French toast.",
+    "image": "challah.jpg",
+    "intro": "Challah is the braided Jewish bread eaten on the Sabbath and holidays. My mom made it every week when I was growing up, and I have fond memories of \"helping\" her in the kitchen on Fridays. The leftovers make terrific French toast, and I often bake it just for that. My version started from the challah recipe in the manual for my Cuisinart Prep-9 food processor, and it comes remarkably close to what I remember from childhood. You'll need a food processor with a dough blade.",
+    "source": {"name": "Cuisinart food processor recipe book (Prep-9)", "url": "http://www.cuisinart.com/share/pdf/manuals/dlc-2009chb.pdf"},
+    "yield": "1 loaf (about 1 1/2 pounds)",
+    "ingredients": [
+      "3 tablespoons granulated sugar, divided",
+      "1 package active dry yeast (about 2 1/4 teaspoons)",
+      "1/4 cup warm water (105–115°F)",
+      "3 1/4 cups unbleached all-purpose flour",
+      "1 1/2 teaspoons table salt",
+      "1/2 cup cold water",
+      "1/3 cup unsalted butter, melted",
+      "1 large egg",
+      "Egg glaze: 1 large egg beaten with 1 tablespoon water",
+      "Cooking spray (I like olive oil spray)"
+    ],
+    "steps": [
+      "Wake up the yeast: stir 2 teaspoons of the sugar and the yeast into the warm water in a 2-cup measuring cup and give it about 5 minutes to get foamy.",
+      "Fit the food processor with the dough blade. Put in the flour, the rest of the sugar and the salt, and pulse a couple of times to mix.",
+      "Stir the cold water, melted butter and egg into the yeast. With the processor running, pour the liquid in through the feed tube in a steady stream, only as fast as the flour takes it up.",
+      "When the dough comes together in a ball, let the machine run another 45 seconds to knead it.",
+      "Put the dough in a floured zip-top bag, seal it and leave it somewhere warm until it doubles, about 1 to 1 1/2 hours.",
+      "Turn the dough out on a lightly floured counter, punch it down and cut it into 3 equal pieces. Roll each into a rope about 14 inches long and 1 1/2 inches thick.",
+      "Lay the ropes side by side on a sprayed baking sheet and braid them loosely, starting at one end. Stretch each end into a point, pinch it closed and tuck it under.",
+      "Cover with sprayed plastic wrap and let it rise again until doubled, about 45 minutes. Heat the oven to 375°F for the last 15 minutes.",
+      "Brush the braid with the egg glaze and bake on the lower third of the oven for 20 minutes.",
+      "Turn the oven down to 350°F and bake about 10 minutes more, until it's nicely browned and sounds hollow when you tap the bottom. Cool on a wire rack."
+    ]
+  },
+  {
+    "slug": "wild-salmon-with-lemon-dill-butter",
+    "name": "Wild Salmon with Lemon Dill Butter",
+    "categories": ["Fish"],
+    "summary": "Pan-seared wild salmon with lemon dill butter and a spinach salad.",
+    "image": "salmon.jpg",
+    "intro": "I found a nice-looking wild Pacific salmon at a local market and decided to have it for dinner. I pan-seared it and served it with a lemon dill butter and a baby spinach salad with lemon mustard dressing. It was an improvisation, but it turned out quite good.",
+    "ingredients": [
+      "Wild salmon filet",
+      "Salt and pepper",
+      "Extra virgin olive oil",
+      "4 tablespoons butter, melted",
+      "Juice of 1 1/2 lemons, plus lemon wedges for serving",
+      "1 tablespoon chopped fresh dill",
+      "About 1 tablespoon good French Dijon mustard",
+      "Baby spinach"
+    ],
+    "steps": [
+      "Make the dressing: mix about a tablespoon of Dijon mustard with about 1/4 cup olive oil, the juice of half a lemon, salt and pepper. Set aside.",
+      "Wash and fully dry the baby spinach and set it aside; don't dress it until just before serving.",
+      "Make the sauce: mix the melted butter with the juice of one lemon, about 4 tablespoons olive oil and the chopped dill.",
+      "Cut lemon wedges for serving.",
+      "Remove the line of pin bones from the salmon with tweezers or clean needle-nose pliers, then season with salt and pepper.",
+      "Heat a large cast-iron pan over medium heat with a couple of tablespoons of olive oil. Turn the heat up to medium-high and add the salmon skin-side down. Cook about 4 minutes, then turn and cook another 3 to 6 minutes, depending on thickness.",
+      "Place the salmon skin-side down, pour the lemon dill butter over it and arrange the lemon wedges around it.",
+      "Toss the spinach with the dressing and serve both right away."
+    ]
+  },
+  {
+    "slug": "egg-rolls",
+    "name": "Egg Rolls",
+    "categories": ["Pork", "Side Dishes"],
+    "summary": "Crispy pork and cabbage egg rolls with a sweet and sour dipping sauce.",
+    "image": "egg-rolls.jpg",
+    "intro": "Delicious, crispy egg rolls with a sweet and sour dipping sauce. What could be better? For a vegetarian version, leave out the pork and fish sauce and use a little more of the vegetables.",
+    "yield": "About 20 egg rolls",
+    "ingredients": [
+      "1 package egg roll wrappers (about 20)",
+      "1/2 teaspoon ginger, finely minced",
+      "2 to 3 tablespoons sesame oil",
+      "1 1/2 cups shredded green cabbage",
+      "1/2 cup shredded red cabbage",
+      "1/2 cup shredded carrots",
+      "4 green onions, finely chopped",
+      "1 cup sprouts (about 1/4 lb)",
+      "2 tablespoons soy sauce",
+      "1 tablespoon fish sauce (or oyster sauce)",
+      "1 lb ground pork",
+      "Canola oil, for frying",
+      "Sauce: 1/2 cup orange juice",
+      "Sauce: 1/2 cup brown sugar",
+      "Sauce: 1 teaspoon fresh-squeezed lemon juice",
+      "Sauce: 1 tablespoon potato starch (or corn starch or arrowroot)",
+      "Sauce: 1 tablespoon water"
+    ],
+    "steps": [
+      "Heat the sesame oil in a large wok or skillet over high heat. Add the ginger and ground pork and sauté until lightly browned, 2 to 3 minutes.",
+      "Add the cabbage, carrots and green onions and cook another 2 to 3 minutes, until tender.",
+      "Stir in the soy sauce and fish sauce, then take it off the heat and let the filling cool.",
+      "Put about 2 tablespoons of filling in the center of each wrapper and roll halfway from one corner. Brush the rest of the wrapper with water, fold in the two side corners and roll up the rest of the way.",
+      "Heat the canola oil to about 350°F in a large skillet (I prefer cast iron).",
+      "Fry 3 or 4 rolls at a time, flap side down first, turning occasionally until golden brown. Drain on a wire rack or paper towels.",
+      "For the sauce, mix the starch and water in a small bowl. Warm the orange juice, brown sugar and lemon juice in a small saucepan over medium heat, add the starch mixture and stir constantly until it thickens."
+    ]
+  },
+  {
+    "slug": "cranberry-chutney",
+    "name": "Cranberry Chutney",
+    "categories": ["Side Dishes"],
+    "summary": "Apple and orange cranberry chutney, my take on Julia and Jacques.",
+    "image": "cranberry-chutney.jpg",
+    "intro": "I first saw this on \"Julia and Jacques Cooking at Home\" with Julia Child and Jacques Pépin, and I've changed it to suit my own taste, so it's a bit different from the show's version.",
+    "source": {"name": "Inspired by Julia Child and Jacques Pépin, Julia and Jacques Cooking at Home"},
+    "yield": "About 3 cups",
+    "ingredients": [
+      "1 large Granny Smith apple",
+      "1 medium lemon (zest and juice)",
+      "1 cup orange juice",
+      "2 1/2 cups fresh cranberries (one 12-ounce bag)",
+      "1 cup sugar",
+      "1 teaspoon cinnamon"
+    ],
+    "steps": [
+      "Peel and core the apple and cut it into small chunks. You should have about 1 1/2 cups.",
+      "Zest the lemon, then squeeze out the juice.",
+      "Put everything in a heavy 2- or 3-quart saucepan, the orange juice and cranberries first, and stir it together over medium-high heat.",
+      "Cover and bring to a boil on high, then stir, turn it down to medium and let it cook covered for about 10 minutes, until the cranberries have all popped.",
+      "Take the lid off, lower the heat and let it simmer 10 to 15 minutes more, until it's nice and thick.",
+      "Let it cool to room temperature before serving."
+    ],
+    "notes": "Keeps in the refrigerator for several weeks, or longer in the freezer."
+  },
+  {
+    "slug": "pasta-with-vegetables-and-tuna",
+    "name": "Pasta with Vegetables and Tuna",
+    "categories": ["Pasta"],
+    "summary": "An easy weeknight pasta with peppers, squash, artichokes, sun-dried tomatoes and tuna.",
+    "image": "pasta.jpg",
+    "intro": "Here's an easy and delicious pasta dish made with vegetables and tuna. I made a time-lapse video of it, too.",
+    "video": "https://www.youtube.com/watch?v=aEbilu_0IKs",
+    "ingredients": [
+      "Pasta (spaghetti or whatever kind you prefer)",
+      "1 zucchini",
+      "1 yellow squash",
+      "1 green bell pepper",
+      "1 red bell pepper",
+      "1 yellow bell pepper",
+      "2 to 3 cans chunk white tuna in water",
+      "2 to 3 cloves garlic",
+      "1 jar artichoke hearts",
+      "1 jar sun-dried tomatoes",
+      "1/4 cup extra virgin olive oil, plus more for cooking",
+      "Salt, to taste",
+      "Oregano, to taste",
+      "Red pepper flakes, to taste",
+      "Grated parmesan cheese"
+    ],
+    "steps": [
+      "Cook the pasta in boiling water with a few tablespoons of olive oil until al dente. Set aside.",
+      "Halve the zucchini and yellow squash lengthwise and slice about 1/4 inch thick.",
+      "Cut the bell peppers into pieces about 1 inch square.",
+      "Peel and mince the garlic. Drain the tuna.",
+      "Cut the artichoke hearts and sun-dried tomatoes into thin strips.",
+      "Heat a few tablespoons of olive oil in a wok, add the garlic and stir briefly.",
+      "Add the zucchini, squash and peppers and stir. Add a few tablespoons of water, cover and steam until tender.",
+      "Season with salt, oregano and red pepper flakes (you'll check again after adding the pasta).",
+      "Add the cooked pasta and 1/4 to 1/2 cup olive oil, enough to coat it.",
+      "Add the sun-dried tomatoes, artichoke hearts and tuna and stir. Adjust the seasoning and serve with grated parmesan."
+    ]
+  }
+]

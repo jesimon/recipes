@@ -3,16 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Our Recipes</title>
+<title>Inspired by Good Food</title>
+<meta name="description" content="Recipes from Jeremy and Suzanne's kitchen.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-<h1>Our Recipes</h1>
+<h1>Inspired by Good Food</h1>
 <p class="lede">Recipes from Jeremy and Suzanne's kitchen.</p>
-<ul class="index">
-<li><a href="banana-bread/">Best Banana Bread<span>Ripe bananas, brown sugar and toasted walnuts</span></a></li>
+<input id="q" type="search" placeholder="Search recipes" aria-label="Search recipes">
+<div class="filters"><button class="on" data-cat="">All</button><button data-cat="Breads">Breads</button><button data-cat="Fish">Fish</button><button data-cat="Meat">Meat</button><button data-cat="Pasta">Pasta</button><button data-cat="Pork">Pork</button><button data-cat="Poultry">Poultry</button><button data-cat="Side Dishes">Side Dishes</button><button data-cat="Vegetarian">Vegetarian</button></div>
+<ul class="index" id="list">
+<li data-cats="Breads"><a href="banana-bread/">Best Banana Bread<span>Ripe bananas, brown sugar and toasted walnuts</span></a></li>
+<li data-cats="Poultry"><a href="buffalo-chicken-bites/">Buffalo Chicken Bites<span>Crispy bite-sized boneless chicken with a buffalo dipping sauce.</span></a></li>
+<li data-cats="Breads"><a href="challah/">Challah<span>Braided Sabbath bread made in the food processor, and the best base for French toast.</span></a></li>
+<li data-cats="Meat"><a href="chili-con-carne/">Chili Con Carne<span>A big pot of family-recipe chili with beer and two kinds of peppers.</span></a></li>
+<li data-cats="Side Dishes"><a href="cranberry-chutney/">Cranberry Chutney<span>Apple and orange cranberry chutney, my take on Julia and Jacques.</span></a></li>
+<li data-cats="Pork|Side Dishes"><a href="egg-rolls/">Egg Rolls<span>Crispy pork and cabbage egg rolls with a sweet and sour dipping sauce.</span></a></li>
+<li data-cats="Side Dishes|Vegetarian"><a href="guacamole/">Guacamole<span>Chunky fresh guacamole: chopped, never mashed.</span></a></li>
+<li data-cats="Breads"><a href="honey-wheat-bread/">Honey Wheat Bread<span>A crusty honey wheat boule, baked on tile with a burst of steam.</span></a></li>
+<li data-cats="Side Dishes|Vegetarian"><a href="hummus/">Hummus<span>My mom&#x27;s hummus, smooth and creamy from the food processor.</span></a></li>
+<li data-cats="Pasta"><a href="pasta-with-vegetables-and-tuna/">Pasta with Vegetables and Tuna<span>An easy weeknight pasta with peppers, squash, artichokes, sun-dried tomatoes and tuna.</span></a></li>
+<li data-cats="Side Dishes|Vegetarian"><a href="sweet-potato-chips/">Sweet Potato Chips<span>Thin, crisp sweet potato chips with sea salt.</span></a></li>
+<li data-cats="Meat"><a href="tenderloin-filet-and-braised-brussels-sprouts/">Tenderloin Filet and Braised Brussels Sprouts<span>Broiled grass-fed filets with a red wine shallot reduction and braised Brussels sprouts.</span></a></li>
+<li data-cats="Fish"><a href="wild-salmon-with-lemon-dill-butter/">Wild Salmon with Lemon Dill Butter<span>Pan-seared wild salmon with lemon dill butter and a spinach salad.</span></a></li>
 </ul>
+<p id="none" hidden>No recipes match.</p>
 </main>
+<script>
+const q=document.getElementById('q'),list=[...document.querySelectorAll('#list li')],btns=[...document.querySelectorAll('.filters button')];
+let cat='';
+function apply(){const t=q.value.trim().toLowerCase();let n=0;
+for(const li of list){const ok=(!cat||li.dataset.cats.split('|').includes(cat))&&(!t||li.textContent.toLowerCase().includes(t));li.hidden=!ok;if(ok)n++;}
+document.getElementById('none').hidden=n>0;}
+q.addEventListener('input',apply);
+btns.forEach(b=>b.addEventListener('click',()=>{cat=b.dataset.cat;btns.forEach(x=>x.classList.toggle('on',x===b));apply();}));
+</script>
 </body>
 </html>
