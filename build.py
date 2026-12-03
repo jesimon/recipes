@@ -69,7 +69,7 @@ def page(r):
     if r.get("video"):
         parts.append(f'<p><a href="{e(r["video"])}">Watch the time-lapse video</a></p>')
     parts.append("<h2>Ingredients</h2>\n<ul class=\"ingredients\">")
-    parts += [f"<li>{e(i)}</li>" for i in r["ingredients"]]
+    parts += [f'<li class="sub">{e(i.rstrip(":"))}</li>' if i.endswith(":") else f"<li>{e(i)}</li>" for i in r["ingredients"]]
     parts.append("</ul>\n<h2>Instructions</h2>\n<ol class=\"steps\">")
     parts += [f"<li>{e(s)}</li>" for s in r["steps"]]
     parts.append("</ol>")
