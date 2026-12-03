@@ -3442,38 +3442,6 @@
     }
   },
   {
-    "slug": "gazpacho",
-    "name": "Gazpacho",
-    "categories": [
-      "Soups & Stews",
-      "Vegan",
-      "Vegetarian"
-    ],
-    "summary": "Chunky chilled vegetable soup with tomato juice, olive oil and a kick of hot paprika.",
-    "ingredients": [
-      "3 Red bell peppers, diced",
-      "3 Medium cucumbers, diced",
-      "5 Medium plum tomatoes, diced",
-      "2 Medium red onions, diced",
-      "2 Cloves garlic, minced",
-      "1 Quart cold tomato juice",
-      "1 Cup extra virgin olive oil",
-      "1 Tsp salt",
-      "1/2 Tsp oregano",
-      "1/2 Tsp basil",
-      "2 Tbsp wine vinegar",
-      "1 Tsp Tabasco sauce",
-      "1 Tsp Szeged hot paprika",
-      "2 Tbsp lemon juice"
-    ],
-    "steps": [
-      "Dice the peppers, cucumbers, tomatoes and onions and mince the garlic. Put it all in a large bowl.",
-      "Stir in the cold tomato juice, olive oil, salt, oregano, basil, vinegar, Tabasco, hot paprika and lemon juice.",
-      "Cover and refrigerate overnight. Serve very cold."
-    ],
-    "notes": "It's best made a day ahead. If you're short on time, chill the tomato juice and olive oil beforehand."
-  },
-  {
     "slug": "general-tso-meatballs",
     "name": "General Tso Meatballs",
     "categories": [
@@ -7807,7 +7775,7 @@
     }
   },
   {
-    "slug": "gazpacho-2",
+    "slug": "gazpacho",
     "name": "Gazpacho",
     "categories": [
       "Soups & Stews",
